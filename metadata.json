@@ -1,0 +1,8 @@
+{
+  "name": "HeartSpark - Small Steps, Big Character",
+  "description": "A character-building platform for children and teens, featuring moral stories, sermons, biblical movies, and educational quiz games.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
